@@ -2,7 +2,7 @@
 %global appid com.system76.CosmicViewer
 
 Name:           cosmic-viewer
-Version:        1.11.0
+Version:        1.12.0
 Release:        %{?beta:0.%{beta}.}1
 Summary:        COSMIC Image Viewer
 Group:          Desktop/COSMIC
